@@ -21,4 +21,13 @@
         return Response.ok().entity(gson.toJson(new Person("Henning", 55)).build();
     }
     ```
-4. When using postman - allways make sure you have the right MediaType: 
+4. When using postman - allways make sure you have 
+   1. the right MediaType  
+   2. added json to your request body like it shows in this image:  
+![](media/postman.bmp)
+5. If nothing else works
+   1. create a new project in netbeans.
+   2. new Restful webservce from Patterns
+   3. insert dependency in Maven
+   4. test your restservice @GET method from the browser
+   5. Gradually move each desired method over and keep testing while you do it. You should now find what is wrong.
